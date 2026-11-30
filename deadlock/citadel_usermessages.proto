@@ -759,7 +759,6 @@ message CCitadelUserMsg_ChangeHeroStatus {
 
 message CCitadelUserMsg_MusicQueue {
 	optional .CitadelMusicMsgType queue = 1 [default = k_EMusicQueue_Invalid];
-	optional float fall_duration = 2;
 }
 
 message CCitadelUserMsg_LocalLobby {
