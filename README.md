@@ -1,8 +1,8 @@
 # Steam and Valve game protobufs
 
-Protobufs of Steam and Valve's games, dumped automatically as updates arrive in [SteamTracking](https://github.com/SteamTracking/SteamTracking) and its GameTracking repositories. The `csgo` folder holds Counter-Strike 2.
+Protobufs of Steam and Valve's games. This repository syncs them from [SteamTracking](https://github.com/SteamTracking/SteamTracking) and the GameTracking repositories after each update. The `csgo` folder holds Counter-Strike 2.
 
-Protobufs from binaries are dumped with [SteamKit's protobuf dumper](https://github.com/SteamRE/SteamKit/tree/master/Resources/ProtobufDumper).
+[SteamKit's protobuf dumper](https://github.com/SteamRE/SteamKit/tree/master/Resources/ProtobufDumper) dumps the protobufs from binaries.
 
 Each folder has the `google/protobuf/descriptor.proto` of its binaries, because game binaries add options such as `boxed_type`. Compile with that folder as the import path:
 
@@ -10,7 +10,7 @@ Each folder has the `google/protobuf/descriptor.proto` of its binaries, because 
 protoc -I csgo csgo/usermessages.proto
 ```
 
-The `webui` folder is dumped from Steam's minified JavaScript by a [separate dumper](https://github.com/SteamTracking/SteamTracking/blob/master/tools/dump_javascript_protobufs.ts), so it lacks some information that binary dumps have.
+A [separate dumper](https://github.com/SteamTracking/SteamTracking/blob/master/tools/dump_javascript_protobufs.ts) reads the `webui` protobufs from Steam's minified JavaScript. These dumps lack some information that binary dumps have.
 
 > [!NOTE]
 > Artifact and Underlords protobufs are no longer updated automatically.
