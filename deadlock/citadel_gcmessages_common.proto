@@ -266,6 +266,10 @@ message CSOCitadelHideoutLobby {
 		optional bool hideout_holiday_award_2024 = 30;
 		optional bool hideout_holiday_award_2025 = 32;
 		optional uint32 ranked_season_1_season_rank = 33 [boxed_type = "PackedRank_t"];
+		optional uint32 hideout_xmas_2026_present1 = 34;
+		optional uint32 hideout_xmas_2026_present2 = 35;
+		optional uint32 hideout_xmas_2026_present3 = 36;
+		optional uint32 hideout_xmas_2026_naughty = 37;
 	}
 
 	enum EServerStatus {
@@ -375,6 +379,7 @@ message CSOCitadelParty {
 		repeated .CSOCitadelParty.ServerRegion available_regions = 8;
 		optional bool duplicate_heroes_enabled = 9;
 		optional uint32 corrupted_item_shop_spawn_minutes = 10;
+		optional bool christmas_broker_disabled = 11;
 	}
 
 	message RankedScores {

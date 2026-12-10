@@ -35,3 +35,11 @@ message CMsgPeriodicResourceValue {
 	optional uint32 periodic_resource_max = 1;
 	optional uint32 periodic_resource_used = 2;
 }
+
+message CMsgEventActionGrantResult {
+	optional uint32 action_id = 1;
+	optional uint32 grant_index = 2;
+	optional uint32 score_index = 3;
+	optional uint32 reward_index = 4;
+	optional bytes grant_data = 5;
+}

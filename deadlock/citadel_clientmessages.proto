@@ -30,6 +30,7 @@ enum ECitadelClientMessages {
 	CITADEL_CM_HideoutInteract = 1027;
 	CITADEL_CM_HeroReleaseVote = 1028;
 	CITADEL_CM_MapTargetingCursor = 1029;
+	CITADEL_CM_HideoutViewingExit = 1034;
 }
 
 message CCitadelClientMsg_Pause {
@@ -206,4 +207,7 @@ message CCitadelClientMsg_HideoutInteract {
 
 message CCitadelClientMsg_HeroReleaseVote {
 	optional uint32 voted_hero_id = 1 [boxed_type = "HeroID_t"];
+}
+
+message CCitadelClientMsg_HideoutViewingExit {
 }

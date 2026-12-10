@@ -252,6 +252,7 @@ message CSOCitadelServerStaticLobby {
 	optional .ECitadelCabalMMTier cabal_mm_tier = 32 [default = k_eCabalMMTier_Invalid];
 	repeated .CServerCabalInfo server_cabal_info = 33;
 	optional uint32 corrupted_item_shop_spawn_minutes = 34;
+	optional bool christmas_broker_disabled = 35;
 }
 
 message CSOCitadelServerHideoutLobby {

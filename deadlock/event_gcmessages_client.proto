@@ -186,16 +186,8 @@ message CMsgClientToGCClaimEventAction {
 	optional uint64 consume_item_id = 7 [boxed_type = "itemid_t"];
 }
 
-message CMsgEventActionGrantLootListRewardData {
+message CMsgEventActionGrantRewardData_LootList {
 	repeated uint32 item_def = 1 [boxed_type = "item_definition_index_t"];
-}
-
-message CMsgEventActionGrantResult {
-	optional uint32 action_id = 1;
-	optional uint32 grant_index = 2;
-	optional uint32 score_index = 3;
-	optional uint32 reward_index = 4;
-	optional bytes grant_data = 5;
 }
 
 message CMsgClientToGCClaimEventActionResponse {
@@ -216,6 +208,7 @@ message CMsgClientToGCClaimEventActionResponse {
 		k_eInvalidScoreMode = 13;
 		k_eRequiresSubscription = 14;
 		k_eInvalidItem = 15;
+		k_eNotYetClaimable = 16;
 	}
 
 	optional .CMsgClientToGCClaimEventActionResponse.EResponse result = 1 [default = k_eInternalError];

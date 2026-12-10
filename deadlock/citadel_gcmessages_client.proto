@@ -373,7 +373,6 @@ message CSOGameAccountClient {
 	optional uint32 report_ban_until = 13;
 	optional uint32 priority_tokens = 15;
 	optional uint32 priority_token_progress = 16;
-	optional uint32 priority_tokens_earned = 17;
 	optional uint32 brawl_wins = 18;
 	optional uint32 brawl_losses = 19;
 	optional uint32 brawl_kills = 20;
@@ -752,6 +751,7 @@ message CMsgClientToGCPartyAction {
 		k_eSetCorruptedItemShopSpawnTime = 26;
 		k_eSetActiveCabal = 27;
 		k_eSetCabalMMTier = 28;
+		k_eSetChristmasBrokerDisabled = 29;
 	}
 
 	optional fixed64 party_id = 1 [boxed_type = "PartyID_t"];
@@ -1192,6 +1192,7 @@ message CMsgClientToGCDevAction {
 		k_eExonerateAccount = 12;
 		k_eRequireAccountInMM = 13;
 		k_eResetAccountSurvey = 14;
+		k_eModifyAccountStat = 15;
 	}
 
 	optional .CMsgClientToGCDevAction.EAction action = 1 [default = k_eSetDeveloper];
